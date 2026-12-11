@@ -432,7 +432,8 @@ h1, h2, h3, h4 {
   margin: 1.5rem 0;
 }
 
-.ords-activities > h2 {
+.ords-activities > h2,
+.ords-events > h2 {
   font-size: 1.6rem;
   margin: 0 0 1rem;
 }
@@ -581,6 +582,7 @@ h1, h2, h3, h4 {
   color: #176b75;
   white-space: nowrap;
   padding-left: 0;
+  width: 1%;
 }
 
 .ords-all-events {

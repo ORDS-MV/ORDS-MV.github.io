@@ -1,3 +1,4 @@
+
 ---
 layout: splash
 author_profile: false
@@ -9,8 +10,8 @@ title: "ORDS-MV"
 <section class="ords-hero">
 
   <img class="ords-hero-logo"
-     src="{{ '/assets/images/ordsmv-hex-sticker.png' | relative_url }}"
-     alt="ORDS-MV Hex Sticker">
+       src="{{ '/assets/images/ordsmv-hex-sticker.png' | relative_url }}"
+       alt="ORDS-MV Hex Sticker">
 
   <p class="ords-eyebrow">
     A scientific community in Mecklenburg-Vorpommern
@@ -44,7 +45,7 @@ title: "ORDS-MV"
     <i class="fas fa-code" aria-hidden="true"></i>
     <h3>Reproducible Research</h3>
     <p>
-      Reproducible workflows, transparent statistisc
+      Reproducible workflows, transparent statistics
       and research software.
     </p>
   </div>
@@ -89,103 +90,111 @@ title: "ORDS-MV"
 </section>
 
 
-<!-- Next events -->
+<!-- Two-column layout: latest posts and upcoming events -->
 
+<div class="ords-updates">
 
-<section class="ords-activities ords-events">
+  <!-- Latest posts: left column -->
 
-  <h2>Upcoming Events</h2>
+  <section class="ords-activities" id="activities">
 
-  {% assign today = site.time | date: "%Y-%m-%d" %}
-  {% assign events = site.data.events | sort: "date" %}
-  {% assign event_count = 0 %}
+    <h2>Latest from our ORDS-community</h2>
 
-  <table class="ords-events-table">
-    <tbody>
+    <div class="ords-post-grid">
 
-      {% for event in events %}
-        {% if event.date >= today and event_count < 3 %}
+      {% for post in site.posts limit:3 %}
 
-          <tr>
-            <td><strong>{{ event.date }}</strong></td>
-            <td>
-              <strong>{{ event.title }}</strong>
-              <div class="ords-event-details">
-                {{ event.time }} · {{ event.location }}
-              </div>
-            </td>
-          </tr>
+      <article class="ords-post-card">
 
-          {% assign event_count = event_count | plus: 1 %}
-
+        {% if post.header.teaser %}
+        <a href="{{ post.url | relative_url }}">
+          <img src="{{ post.header.teaser | relative_url }}"
+               alt="">
+        </a>
         {% endif %}
+
+        <div class="ords-post-content">
+
+          <p class="ords-post-date">
+            {{ post.date | date: "%B %Y" }}
+          </p>
+
+          <h3>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </h3>
+
+          <p>
+            {{ post.excerpt | strip_html | truncatewords: 25 }}
+          </p>
+
+          <a class="ords-read-more"
+             href="{{ post.url | relative_url }}">
+            Read more &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
       {% endfor %}
 
-    </tbody>
-  </table>
+    </div>
 
-  {% if event_count == 0 %}
-    <p>No upcoming events are currently scheduled.</p>
-  {% endif %}
+    <a class="ords-all-posts"
+       href="{{ '/all-posts/' | relative_url }}">
+      View all posts &rarr;
+    </a>
 
-  <a class="ords-all-events" href="{{ '/events/' | relative_url }}">
-    View all events &rarr;
-  </a>
-
-</section>
+  </section>
 
 
-<!-- Latest posts -->
+  <!-- Upcoming events: right column -->
 
-<section class="ords-activities" id="activities">
+  <section class="ords-events">
 
-  <h2>Latest from our ORDS-community</h2>
+    <h2>Upcoming Events</h2>
 
-  <div class="ords-post-grid">
+    {% assign today = site.time | date: "%Y-%m-%d" %}
+    {% assign events = site.data.events | sort: "date" %}
+    {% assign event_count = 0 %}
 
-    {% for post in site.posts limit:3 %}
+    <table class="ords-events-table">
+      <tbody>
 
-    <article class="ords-post-card">
+        {% for event in events %}
+          {% if event.date >= today and event_count < 3 %}
 
-      {% if post.header.teaser %}
-      <a href="{{ post.url | relative_url }}">
-        <img src="{{ post.header.teaser | relative_url }}"
-             alt="">
-      </a>
-      {% endif %}
+            <tr>
+              <td>
+                <strong>{{ event.date }}</strong>
+              </td>
+              <td>
+                <strong>{{ event.title }}</strong>
+                <div class="ords-event-details">
+                  {{ event.time }} · {{ event.location }}
+                </div>
+              </td>
+            </tr>
 
-      <div class="ords-post-content">
+            {% assign event_count = event_count | plus: 1 %}
 
-        <p class="ords-post-date">
-          {{ post.date | date: "%B %Y" }}
-        </p>
+          {% endif %}
+        {% endfor %}
 
-        <h3>
-          <a href="{{ post.url | relative_url }}">
-            {{ post.title }}
-          </a>
-        </h3>
+      </tbody>
+    </table>
 
-        <p>
-          {{ post.excerpt | strip_html | truncatewords: 25 }}
-        </p>
+    {% if event_count == 0 %}
+      <p>No upcoming events are currently scheduled.</p>
+    {% endif %}
 
-        <a class="ords-read-more"
-           href="{{ post.url | relative_url }}">
-          Read more &rarr;
-        </a>
+    <a class="ords-all-events"
+       href="{{ '/events/' | relative_url }}">
+      View all events &rarr;
+    </a>
 
-      </div>
+  </section>
 
-    </article>
-
-    {% endfor %}
-
-  </div>
-
-  <a class="ords-all-posts"
-     href="{{ '/all-posts/' | relative_url }}">
-    View all posts &rarr;
-  </a>
-
-</section>
+</div>
