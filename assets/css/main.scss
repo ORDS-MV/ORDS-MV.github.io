@@ -84,3 +84,263 @@ h1, h2, h3, h4 {
 .page__footer {
   background-color: #f0f5f6;
 }
+
+
+/* =========================================
+   ORDS-MV Homepage
+   ========================================= */
+
+/* Hero section */
+
+.ords-hero {
+  background: linear-gradient(135deg, #e8f3f2, #f3f7fa);
+  padding: clamp(2rem, 5vw, 4rem);
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+.ords-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #176b75;
+}
+
+.ords-hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.15;
+  color: #174b60;
+  margin: 1rem 0;
+}
+
+.ords-hero h2 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin: 1rem 0;
+  border: none;
+}
+
+.ords-intro {
+  max-width: 760px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Buttons */
+
+.ords-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.8rem;
+}
+
+.ords-button,
+.ords-button-outline {
+  display: inline-block;
+  padding: 0.8rem 1.3rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.ords-button,
+.ords-button:visited {
+  background: #176b75;
+  color: white;
+}
+
+.ords-button:hover {
+  background: #174b60;
+  color: white;
+}
+
+.ords-button-outline,
+.ords-button-outline:visited {
+  border: 1px solid #176b75;
+  color: #176b75;
+}
+
+.ords-button-outline:hover {
+  background: #dcebea;
+}
+
+/* Research topics */
+
+.ords-topics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.ords-topic {
+  text-align: center;
+  padding: 1rem;
+}
+
+.ords-topic i {
+  font-size: 2.4rem;
+  color: #176b75;
+  margin-bottom: 0.6rem;
+}
+
+.ords-topic h3 {
+  font-size: 1.15rem;
+}
+
+.ords-topic p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* Monthly meetings */
+
+.ords-meetings {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  background: #f0f5f6;
+  border-left: 4px solid #176b75;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 3rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ords-meetings > i {
+  font-size: 2.5rem;
+  color: #176b75;
+  margin-top: 0.5rem;
+}
+
+.ords-meetings h2 {
+  margin-top: 0;
+  border: none;
+}
+
+.ords-meeting-time {
+  color: #176b75;
+  font-weight: 600;
+}
+
+.ords-meetings p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Latest posts */
+
+.ords-activities {
+  margin: 3rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ords-activities > h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.ords-post-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.ords-post-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease,
+              transform 0.2s ease;
+}
+
+.ords-post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.ords-post-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.ords-post-content {
+  padding: 1.5rem;
+}
+
+.ords-post-date {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+
+.ords-post-card h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin: 0.8rem 0;
+}
+
+.ords-post-card h3 a {
+  text-decoration: none;
+}
+
+.ords-post-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.ords-read-more,
+.ords-all-posts {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #176b75;
+  text-decoration: none;
+}
+
+.ords-all-posts {
+  display: inline-block;
+  margin-top: 1.5rem;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+
+  .ords-post-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .ords-topics,
+  .ords-post-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .ords-meetings {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .ords-hero {
+    padding: 1.5rem;
+  }
+
+  .ords-hero h2 {
+    font-size: 1.15rem;
+  }
+
+}

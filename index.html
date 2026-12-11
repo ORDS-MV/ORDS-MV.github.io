@@ -1,7 +1,151 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: splash
+author_profile: false
+title: "ORDS-MV"
 ---
+
+<!-- Hero section -->
+
+<section class="ords-hero">
+
+  <p class="ords-eyebrow">
+    A scientific community in Mecklenburg-Vorpommern
+  </p>
+
+  <h1>Open. Reproducible. Data Science. Statistics</h1>
+
+  <p class="ords-intro">
+    Connecting researchers across disciplines to share
+    knowledge, discuss challenges and develop collaborative
+    approaches to open and reproducible research.
+  </p>
+
+  <div class="ords-buttons">
+    <a href="#meetings" class="ords-button">
+      Join our monthly meetings
+    </a>
+    <a href="#activities" class="ords-button-outline">
+      Explore our activities
+    </a>
+  </div>
+
+</section>
+
+
+<!-- Our topics -->
+
+<section class="ords-topics">
+
+  <div class="ords-topic">
+    <i class="fas fa-database" aria-hidden="true"></i>
+    <h3>Open &amp; FAIR Data</h3>
+    <p>
+      Research data management, data sharing,
+      data quality and data reuse.
+    </p>
+  </div>
+
+  <div class="ords-topic">
+    <i class="fas fa-code" aria-hidden="true"></i>
+    <h3>Reproducible Research</h3>
+    <p>
+      Reproducible workflows, transparent statistisc
+      and research software.
+    </p>
+  </div>
+
+  <div class="ords-topic">
+    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+    <h3>Teaching &amp; Training</h3>
+    <p>
+      Sharing knowledge, experiences and teaching
+      materials across disciplines.
+    </p>
+  </div>
+
+</section>
+
+
+<!-- Monthly meetings -->
+
+<section class="ords-meetings" id="meetings">
+
+  <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+
+  <div>
+    <h2>Open Monthly Meetings</h2>
+
+    <p class="ords-meeting-time">
+      Every second Friday of the month at 10:00 am
+    </p>
+
+    <p>
+      Our open monthly meetings provide a space to exchange
+      experiences, discuss challenges, articulate needs
+      and develop joint initiatives related to open and
+      reproducible data science and statistics.
+    </p>
+
+    <p>
+      Everyone interested is welcome to join, regardless
+      of career stage or disciplinary background.
+    </p>
+  </div>
+
+</section>
+
+
+<!-- Latest posts -->
+
+<section class="ords-activities" id="activities">
+
+  <h2>Latest from our community</h2>
+
+  <div class="ords-post-grid">
+
+    {% for post in site.posts limit:3 %}
+
+    <article class="ords-post-card">
+
+      {% if post.header.teaser %}
+      <a href="{{ post.url | relative_url }}">
+        <img src="{{ post.header.teaser | relative_url }}"
+             alt="">
+      </a>
+      {% endif %}
+
+      <div class="ords-post-content">
+
+        <p class="ords-post-date">
+          {{ post.date | date: "%B %Y" }}
+        </p>
+
+        <h3>
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title }}
+          </a>
+        </h3>
+
+        <p>
+          {{ post.excerpt | strip_html | truncatewords: 25 }}
+        </p>
+
+        <a class="ords-read-more"
+           href="{{ post.url | relative_url }}">
+          Read more &rarr;
+        </a>
+
+      </div>
+
+    </article>
+
+    {% endfor %}
+
+  </div>
+
+  <a class="ords-all-posts"
+     href="{{ '/all-posts/' | relative_url }}">
+    View all posts &rarr;
+  </a>
+
+</section>
