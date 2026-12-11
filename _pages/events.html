@@ -10,17 +10,21 @@ author_profile: false
   relevant to the ORDS-MV community.
 </p>
 
+{% assign today = site.time | date: "%Y-%m-%d" %}
 {% assign events = site.data.events | sort: "date" %}
+
 {% for event in events %}
+  {% if event.date >= today %}
 
-  <h2>{{ event.title }}</h2>
+    <h2>{{ event.title }}</h2>
 
-  <p>
-    <strong>{{ event.date }}</strong>
-    | {{ event.time }}
-    | {{ event.location }}
-  </p>
+    <p>
+      <strong>{{ event.date }}</strong>
+      | {{ event.time }}
+      | {{ event.location }}
+    </p>
 
-  <p>{{ event.description }}</p>
+    <p>{{ event.description }}</p>
 
+  {% endif %}
 {% endfor %}
