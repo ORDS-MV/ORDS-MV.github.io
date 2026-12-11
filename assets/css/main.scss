@@ -455,3 +455,42 @@ h1, h2, h3, h4 {
     gap: 0.8rem;
   }
 }
+
+
+/* Compact monthly meeting banner */
+
+.ords-meetings {
+  padding: 0.8rem 1.2rem;
+  margin: 1rem 0;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.ords-meetings > i {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.ords-meetings h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.25rem;
+}
+
+.ords-meetings p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.ords-meetings .ords-meeting-time {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .ords-meetings {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+}
