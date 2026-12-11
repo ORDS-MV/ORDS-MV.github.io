@@ -536,3 +536,25 @@ h1, h2, h3, h4 {
     margin-left: auto;
   }
 }
+
+/* ORDS-MV hex sticker */
+
+.ords-hero {
+  display: flow-root;
+}
+
+.ords-hero-logo {
+  float: right;
+  width: 140px;
+  height: auto;
+  margin: 0 0 0.5rem 2rem;
+}
+
+/* Smaller sticker on mobile devices */
+
+@media (max-width: 600px) {
+  .ords-hero-logo {
+    width: 80px;
+    margin: 0 0 0.5rem 1rem;
+  }
+}
