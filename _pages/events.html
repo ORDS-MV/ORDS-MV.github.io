@@ -10,7 +10,8 @@ author_profile: false
   relevant to the ORDS-MV community.
 </p>
 
-{% for event in site.data.events %}
+{% assign events = site.data.events | sort: "date" %}
+{% for event in events %}
 
   <h2>{{ event.title }}</h2>
 
