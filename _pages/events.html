@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: "Upcoming Events"
@@ -5,4 +6,23 @@ permalink: /events/
 author_profile: false
 ---
 
-<p>Welcome to our upcoming events page.</p>
+<p>
+  Upcoming meetings, workshops, conferences and other events
+  relevant to the ORDS-MV community.
+</p>
+
+{% assign events = site.data.events | sort: "date" %}
+
+{% for event in events %}
+
+  <h2>{{ event.title }}</h2>
+
+  <p>
+    <strong>{{ event.date | date: "%d %B %Y" }}</strong>
+    | {{ event.time }}
+    | {{ event.location }}
+  </p>
+
+  <p>{{ event.description }}</p>
+
+{% endfor %}
