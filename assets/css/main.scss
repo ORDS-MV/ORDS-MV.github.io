@@ -344,3 +344,114 @@ h1, h2, h3, h4 {
   }
 
 }
+
+
+/* =========================================
+   Compact homepage layout
+   ========================================= */
+
+/* Hero section */
+.ords-hero {
+  padding: 1.8rem 2.5rem;
+  margin: 0.8rem 0 1.2rem;
+}
+
+.ords-hero h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  margin: 0.5rem 0 0.7rem;
+}
+
+.ords-eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.ords-intro {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  max-width: 950px;
+}
+
+.ords-buttons {
+  margin-top: 1rem;
+}
+
+.ords-button,
+.ords-button-outline {
+  padding: 0.6rem 1rem;
+}
+
+/* Research topics */
+.ords-topics {
+  margin: 1.2rem 0;
+  gap: 1.5rem;
+}
+
+.ords-topic {
+  padding: 0.5rem;
+}
+
+.ords-topic i {
+  font-size: 1.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.ords-topic h3 {
+  margin: 0.5rem 0 0.3rem;
+  font-size: 1.1rem;
+}
+
+.ords-topic p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Monthly meetings */
+.ords-meetings {
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+  gap: 1.2rem;
+}
+
+.ords-meetings > i {
+  font-size: 2rem;
+}
+
+.ords-meetings h2 {
+  margin: 0 0 0.5rem;
+}
+
+.ords-meetings p {
+  margin: 0.4rem 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Latest posts */
+.ords-activities {
+  margin: 1.5rem 0;
+}
+
+.ords-activities > h2 {
+  font-size: 1.6rem;
+  margin: 0 0 1rem;
+}
+
+.ords-post-content {
+  padding: 1rem;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .ords-hero {
+    padding: 1.2rem;
+  }
+
+  .ords-meetings {
+    padding: 1rem;
+  }
+
+  .ords-topics {
+    gap: 0.8rem;
+  }
+}
