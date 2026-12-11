@@ -1,51 +1,23 @@
-
 ---
 ---
 
 @charset "utf-8";
 
-/* =========================================
-   01 – Configuration
-   ========================================= */
-
-/* Typography */
-
+/* Custom typography */
 $sans-serif: "Inter", -apple-system, BlinkMacSystemFont,
              "Segoe UI", Roboto, Arial, sans-serif;
 
-/* ORDS-MV colour palette */
+/* Custom colour palette */
+$primary-color: #176B75;
+$link-color: #176B75;
+$text-color: #334155;
+$background-color: #ffffff;
 
-$ords-primary:    #176b75;
-$ords-heading:    #174b60;
-$ords-text:       #334155;
-$ords-muted:      #475569;
-$ords-light-text: #64748b;
-$ords-border:     #e2e8f0;
-$ords-surface:    #f0f5f6;
-$ords-hero-start: #e8f3f2;
-$ords-hero-end:   #f3f7fa;
-$ords-white:      #ffffff;
-
-/* Minimal Mistakes configuration */
-
-$primary-color:    $ords-primary;
-$link-color:       $ords-primary;
-$text-color:       $ords-text;
-$background-color: $ords-white;
-
-
-/* =========================================
-   02 – Load Minimal Mistakes theme
-   ========================================= */
-
+/* Load Minimal Mistakes theme */
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-
-/* =========================================
-   03 – Global styles
-   ========================================= */
-
+/* Base font size */
 html {
   font-size: 16px;
 }
@@ -54,16 +26,16 @@ body {
   line-height: 1.7;
 }
 
+/* Headings */
 h1, h2, h3, h4 {
   font-weight: 600;
   letter-spacing: -0.025em;
-  color: $ords-heading;
+  color: #174B60;
 }
 
 /* Navigation */
-
 .masthead {
-  border-bottom: 1px solid $ords-border;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .site-title {
@@ -71,27 +43,10 @@ h1, h2, h3, h4 {
   letter-spacing: 0.02em;
 }
 
-/* Sidebar */
-
-.author__bio {
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-/* Footer */
-
-.page__footer {
-  background-color: $ords-surface;
-}
-
-
-/* =========================================
-   04 – Blog posts and archive
-   ========================================= */
-
+/* Blog posts */
 .archive__item {
   padding: 1.2rem 0;
-  border-bottom: 1px solid $ords-border;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .archive__item-title {
@@ -104,6 +59,7 @@ h1, h2, h3, h4 {
   line-height: 1.7;
 }
 
+/* Post content */
 .page__content {
   font-size: 1rem;
   line-height: 1.75;
@@ -113,23 +69,34 @@ h1, h2, h3, h4 {
   margin-bottom: 0.4em;
 }
 
+/* Images */
 .page__content img {
   border-radius: 6px;
 }
 
+/* Sidebar */
+.author__bio {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Footer */
+.page__footer {
+  background-color: #f0f5f6;
+}
+
 
 /* =========================================
-   05 – Homepage: Hero section
+   ORDS-MV Homepage
    ========================================= */
 
+/* Hero section */
+
 .ords-hero {
-  display: flow-root;
-  background: linear-gradient(
-    135deg, $ords-hero-start, $ords-hero-end
-  );
-  padding: 1.5rem 2.5rem;
+  background: linear-gradient(135deg, #e8f3f2, #f3f7fa);
+  padding: clamp(2rem, 5vw, 4rem);
   border-radius: 12px;
-  margin: 0.8rem 0 1.2rem;
+  margin: 2rem 0;
 }
 
 .ords-eyebrow {
@@ -137,15 +104,14 @@ h1, h2, h3, h4 {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: $ords-primary;
-  margin-bottom: 0.5rem;
+  color: #176b75;
 }
 
 .ords-hero h1 {
-  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
   line-height: 1.15;
-  color: $ords-heading;
-  margin: 0.5rem 0 0.7rem;
+  color: #174b60;
+  margin: 1rem 0;
 }
 
 .ords-hero h2 {
@@ -156,106 +122,24 @@ h1, h2, h3, h4 {
 }
 
 .ords-intro {
-  max-width: 100%;
-  font-size: 1rem;
-  line-height: 1.6;
-  margin-bottom: 0;
-}
-
-/* ORDS-MV hex sticker */
-
-.ords-hero-logo {
-  float: right;
-  width: 140px;
-  height: auto;
-  margin: 0 0 0.5rem 2rem;
-}
-
-
-/* =========================================
-   06 – Homepage: Research topics
-   ========================================= */
-
-.ords-topics {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin: 1.2rem 0;
-}
-
-.ords-topic {
-  text-align: center;
-  padding: 0.5rem;
-}
-
-.ords-topic i {
-  font-size: 1.9rem;
-  color: $ords-primary;
-  margin-bottom: 0.3rem;
-}
-
-.ords-topic h3 {
+  max-width: 760px;
   font-size: 1.1rem;
-  margin: 0.5rem 0 0.3rem;
-}
-
-.ords-topic p {
-  font-size: 0.95rem;
-  line-height: 1.5;
-  color: $ords-muted;
-  margin: 0;
-}
-
-
-/* =========================================
-   07 – Homepage: Monthly meetings
-   ========================================= */
-
-.ords-meetings {
-  display: flex;
-  align-items: center;
-  gap: 1.2rem;
-  background: $ords-surface;
-  border-left: 4px solid $ords-primary;
-  border-radius: 8px;
-  padding: 0.8rem 1.2rem;
-  margin: 1rem 0;
-  scroll-margin-top: 2rem;
-}
-
-.ords-meetings > i {
-  font-size: 2rem;
-  color: $ords-primary;
-  margin: 0;
-}
-
-.ords-meeting-info {
-  flex: 1;
-}
-
-.ords-meetings h2 {
-  font-size: 1.2rem;
-  margin: 0 0 0.25rem;
-  border: none;
-}
-
-.ords-meetings p {
-  margin: 0.2rem 0;
-  font-size: 0.9rem;
-  line-height: 1.4;
-}
-
-.ords-meetings .ords-meeting-time {
-  font-size: 1rem;
-  font-weight: 600;
-  color: $ords-primary;
+  line-height: 1.8;
 }
 
 /* Buttons */
 
-.ords-button {
+.ords-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.8rem;
+}
+
+.ords-button,
+.ords-button-outline {
   display: inline-block;
-  padding: 0.6rem 1rem;
+  padding: 0.8rem 1.3rem;
   border-radius: 6px;
   font-size: 0.9rem;
   font-weight: 600;
@@ -265,39 +149,100 @@ h1, h2, h3, h4 {
 
 .ords-button,
 .ords-button:visited {
-  background: $ords-primary;
-  color: $ords-white;
+  background: #176b75;
+  color: white;
 }
 
 .ords-button:hover {
-  background: $ords-heading;
-  color: $ords-white;
+  background: #174b60;
+  color: white;
 }
 
-/* Mailing list button */
-
-.ords-mailinglist {
-  flex-shrink: 0;
-  white-space: nowrap;
+.ords-button-outline,
+.ords-button-outline:visited {
+  border: 1px solid #176b75;
+  color: #176b75;
 }
 
-.ords-mailinglist i {
-  margin-right: 0.4rem;
+.ords-button-outline:hover {
+  background: #dcebea;
 }
 
+/* Research topics */
 
-/* =========================================
-   08 – Homepage: Latest posts
-   ========================================= */
+.ords-topics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.ords-topic {
+  text-align: center;
+  padding: 1rem;
+}
+
+.ords-topic i {
+  font-size: 2.4rem;
+  color: #176b75;
+  margin-bottom: 0.6rem;
+}
+
+.ords-topic h3 {
+  font-size: 1.15rem;
+}
+
+.ords-topic p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* Monthly meetings */
+
+.ords-meetings {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  background: #f0f5f6;
+  border-left: 4px solid #176b75;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 3rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ords-meetings > i {
+  font-size: 2.5rem;
+  color: #176b75;
+  margin-top: 0.5rem;
+}
+
+.ords-meetings h2 {
+  margin-top: 0;
+  border: none;
+}
+
+.ords-meeting-time {
+  color: #176b75;
+  font-weight: 600;
+}
+
+.ords-meetings p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Latest posts */
 
 .ords-activities {
-  margin: 1.5rem 0;
+  margin: 3rem 0;
   scroll-margin-top: 2rem;
 }
 
 .ords-activities > h2 {
-  font-size: 1.6rem;
-  margin: 0 0 1rem;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
 }
 
 .ords-post-grid {
@@ -306,11 +251,9 @@ h1, h2, h3, h4 {
   gap: 1.5rem;
 }
 
-/* Post cards */
-
 .ords-post-card {
-  background: $ords-white;
-  border: 1px solid $ords-border;
+  background: white;
+  border: 1px solid #e2e8f0;
   border-radius: 10px;
   overflow: hidden;
   transition: box-shadow 0.2s ease,
@@ -330,14 +273,14 @@ h1, h2, h3, h4 {
 }
 
 .ords-post-content {
-  padding: 1rem;
+  padding: 1.5rem;
 }
 
 .ords-post-date {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: $ords-light-text;
+  color: #64748b;
 }
 
 .ords-post-card h3 {
@@ -355,13 +298,11 @@ h1, h2, h3, h4 {
   line-height: 1.7;
 }
 
-/* Post navigation */
-
 .ords-read-more,
 .ords-all-posts {
   font-size: 0.9rem;
   font-weight: 600;
-  color: $ords-primary;
+  color: #176b75;
   text-decoration: none;
 }
 
@@ -370,12 +311,7 @@ h1, h2, h3, h4 {
   margin-top: 1.5rem;
 }
 
-
-/* =========================================
-   09 – Responsive layout
-   ========================================= */
-
-/* Tablets */
+/* Responsive layout */
 
 @media (max-width: 900px) {
 
@@ -383,6 +319,215 @@ h1, h2, h3, h4 {
     grid-template-columns: repeat(2, 1fr);
   }
 
+}
+
+@media (max-width: 600px) {
+
+  .ords-topics,
+  .ords-post-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .ords-meetings {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .ords-hero {
+    padding: 1.5rem;
+  }
+
+  .ords-hero h2 {
+    font-size: 1.15rem;
+  }
+
+}
+
+
+/* =========================================
+   Compact homepage layout
+   ========================================= */
+
+/* Hero section */
+.ords-hero {
+  padding: 1.8rem 2.5rem;
+  margin: 0.8rem 0 1.2rem;
+}
+
+.ords-hero h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  margin: 0.5rem 0 0.7rem;
+}
+
+.ords-eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.ords-intro {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  max-width: 950px;
+}
+
+.ords-buttons {
+  margin-top: 1rem;
+}
+
+.ords-button,
+.ords-button-outline {
+  padding: 0.6rem 1rem;
+}
+
+/* Research topics */
+.ords-topics {
+  margin: 1.2rem 0;
+  gap: 1.5rem;
+}
+
+.ords-topic {
+  padding: 0.5rem;
+}
+
+.ords-topic i {
+  font-size: 1.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.ords-topic h3 {
+  margin: 0.5rem 0 0.3rem;
+  font-size: 1.1rem;
+}
+
+.ords-topic p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Monthly meetings */
+.ords-meetings {
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+  gap: 1.2rem;
+}
+
+.ords-meetings > i {
+  font-size: 2rem;
+}
+
+.ords-meetings h2 {
+  margin: 0 0 0.5rem;
+}
+
+.ords-meetings p {
+  margin: 0.4rem 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Latest posts */
+.ords-activities {
+  margin: 1.5rem 0;
+}
+
+.ords-activities > h2 {
+  font-size: 1.6rem;
+  margin: 0 0 1rem;
+}
+
+.ords-post-content {
+  padding: 1rem;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .ords-hero {
+    padding: 1.2rem;
+  }
+
+  .ords-meetings {
+    padding: 1rem;
+  }
+
+  .ords-topics {
+    gap: 0.8rem;
+  }
+}
+
+
+/* Compact monthly meeting banner */
+
+.ords-meetings {
+  padding: 0.8rem 1.2rem;
+  margin: 1rem 0;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.ords-meetings > i {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.ords-meetings h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.25rem;
+}
+
+.ords-meetings p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.ords-meetings .ords-meeting-time {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .ords-meetings {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+}
+
+/* Refine hero section */
+
+.ords-hero {
+  padding: 1.5rem 2.5rem;
+}
+
+.ords-intro {
+  margin-bottom: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .ords-hero {
+    padding: 1.2rem;
+  }
+}
+
+/* Mailing list button */
+
+.ords-meeting-info {
+  flex: 1;
+}
+
+.ords-mailinglist {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.ords-mailinglist i {
+  margin-right: 0.4rem;
+}
+
+@media (max-width: 900px) {
   .ords-meetings {
     flex-wrap: wrap;
   }
@@ -390,40 +535,26 @@ h1, h2, h3, h4 {
   .ords-mailinglist {
     margin-left: auto;
   }
-
 }
 
-/* Smartphones */
+/* ORDS-MV hex sticker */
+
+.ords-hero {
+  display: flow-root;
+}
+
+.ords-hero-logo {
+  float: right;
+  width: 140px;
+  height: auto;
+  margin: 0 0 0.5rem 2rem;
+}
+
+/* Smaller sticker on mobile devices */
 
 @media (max-width: 600px) {
-
-  .ords-hero {
-    padding: 1.2rem;
-  }
-
-  .ords-hero h2 {
-    font-size: 1.15rem;
-  }
-
   .ords-hero-logo {
     width: 80px;
     margin: 0 0 0.5rem 1rem;
   }
-
-  .ords-topics,
-  .ords-post-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .ords-topics {
-    gap: 0.8rem;
-  }
-
-  .ords-meetings {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 0.8rem;
-  }
-
 }
