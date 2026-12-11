@@ -89,6 +89,48 @@ title: "ORDS-MV"
 </section>
 
 
+<!-- Next events -->
+
+<section class="ords-events">
+
+  <h2>Upcoming Events</h2>
+
+  {% assign today = site.time | date: "%Y-%m-%d" %}
+  {% assign events = site.data.events | sort: "date" %}
+  {% assign event_count = 0 %}
+
+  {% for event in events %}
+    {% if event.date >= today and event_count < 3 %}
+
+      <div class="ords-event">
+
+        <div class="ords-event-date">
+          {{ event.date }}
+        </div>
+
+        <div class="ords-event-info">
+          <h3>{{ event.title }}</h3>
+          <p>{{ event.time }} · {{ event.location }}</p>
+        </div>
+
+      </div>
+
+      {% assign event_count = event_count | plus: 1 %}
+
+    {% endif %}
+  {% endfor %}
+
+  {% if event_count == 0 %}
+    <p>No upcoming events are currently scheduled.</p>
+  {% endif %}
+
+  <a class="ords-all-events" href="{{ '/events/' | relative_url }}">
+    View all events &rarr;
+  </a>
+
+</section>
+
+
 <!-- Latest posts -->
 
 <section class="ords-activities" id="activities">
