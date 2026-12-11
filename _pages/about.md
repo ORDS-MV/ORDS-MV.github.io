@@ -3,7 +3,7 @@ permalink: /about/
 title: "About"
 sidebar:
   - title: "ORDS in MV"
-    text: "![ORDS in MV](/assets/images/ordsmv-hex-sticker.png)"
+    text: '<img src="/assets/images/ordsmv-hex-sticker.png" alt="ORDS in MV" style="width: 67%; height: auto; display: block; margin: 0 auto;">'
   - title: "Speakers"
     text: >-
       **Prof. Dr.-Ing. Frank Krüger**<br>
