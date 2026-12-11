@@ -108,9 +108,12 @@ title: "ORDS-MV"
 
           <tr>
             <td><strong>{{ event.date }}</strong></td>
-            <td>{{ event.title }}</td>
-            <td>{{ event.time }}</td>
-            <td>{{ event.location }}</td>
+            <td>
+              <strong>{{ event.title }}</strong>
+              <div class="ords-event-details">
+                {{ event.time }} · {{ event.location }}
+              </div>
+            </td>
           </tr>
 
           {% assign event_count = event_count | plus: 1 %}

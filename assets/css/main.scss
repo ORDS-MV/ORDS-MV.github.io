@@ -587,3 +587,46 @@ h1, h2, h3, h4 {
   font-size: 0.9rem;
   font-weight: 600;
 }
+
+/* Two-column homepage layout */
+
+.ords-updates {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+
+.ords-updates .ords-activities,
+.ords-updates .ords-events {
+  margin: 0;
+}
+
+/* Blog posts arranged vertically */
+
+.ords-updates .ords-post-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Compact event details */
+
+.ords-events-table td {
+  vertical-align: top;
+  padding: 0.7rem 0.4rem;
+}
+
+.ords-event-details {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.2rem;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .ords-updates {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
