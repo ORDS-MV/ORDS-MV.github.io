@@ -494,3 +494,20 @@ h1, h2, h3, h4 {
     gap: 0.8rem;
   }
 }
+
+/* Refine hero section */
+
+.ords-hero {
+  padding: 1.5rem 2.5rem;
+}
+
+.ords-intro {
+  margin-bottom: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .ords-hero {
+    padding: 1.2rem;
+  }
+}
