@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "Upcoming Events"
@@ -6,49 +5,4 @@ permalink: /events/
 author_profile: false
 ---
 
-<p>
-  Upcoming meetings, workshops, conferences and other events
-  relevant to the ORDS-MV community.
-</p>
-
-{% assign today = site.time | date: "%Y-%m-%d" %}
-{% assign events = site.data.events | sort: "date" %}
-{% assign upcoming_count = 0 %}
-
-{% for event in events %}
-  {% assign event_date = event.date | date: "%Y-%m-%d" %}
-
-  {% if event_date >= today %}
-    {% assign upcoming_count = upcoming_count | plus: 1 %}
-
-    <h2>{{ event.title }}</h2>
-
-    <p>
-      <i class="fas fa-calendar-alt" aria-hidden="true"></i>
-      <strong>{{ event.date | date: "%d %B %Y" }}</strong>
-
-      {% if event.time %}
-        &nbsp; | &nbsp; {{ event.time }}
-      {% endif %}
-
-      {% if event.location %}
-        &nbsp; | &nbsp;
-        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-        {{ event.location }}
-      {% endif %}
-    </p>
-
-    {% if event.description %}
-      <p>{{ event.description }}</p>
-    {% endif %}
-
-    {% if event.url %}
-      <p><a href="{{ event.url }}">More information</a></p>
-    {% endif %}
-
-  {% endif %}
-{% endfor %}
-
-{% if upcoming_count == 0 %}
-  <p>No upcoming events are currently scheduled.</p>
-{% endif %}
+<p>Welcome to our upcoming events page.</p>
