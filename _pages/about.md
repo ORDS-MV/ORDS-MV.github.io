@@ -12,11 +12,11 @@ sidebar:
       Department of Electrical Engineering and Computer Science<br>
       [to the Website](https://fiw.hs-wismar.de/bereiche/eui/personen-gremien/prof-dr-ing-frank-krueger/)<br><br>
 
-      **Dr. rer. nat. Anja Eggert**<br>
-      Research Institute for Farm Animal Biology (FBN)<br>
-      Institute of Genetics and Biometry<br>
-      Head of the Service Group Statistical Counselling<br>
-      [to the Website](https://www.fbn-dummerstorf.de/en/institutes/institute-of-genetics-and-biometry/units-and-groups/service-group-statistical-consulting/)<br><br>
+      **Prof. Dr. rer. nat. Anja Eggert**<br>
+      Neubrandenburg University of Applied Sciences<br>
+      Faculty of Agriculture and Food Sciences<br>
+      Department of Datenmanagement, Agriculture and Climate Change<br>
+      [to the Website](https://www.hs-nb.de/en/)<br><br>
 
       **M.Sc. Max Schröder**<br>
       University Library Rostock<br>

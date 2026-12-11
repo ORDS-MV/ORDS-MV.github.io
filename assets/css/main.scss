@@ -511,3 +511,28 @@ h1, h2, h3, h4 {
     padding: 1.2rem;
   }
 }
+
+/* Mailing list button */
+
+.ords-meeting-info {
+  flex: 1;
+}
+
+.ords-mailinglist {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.ords-mailinglist i {
+  margin-right: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .ords-meetings {
+    flex-wrap: wrap;
+  }
+
+  .ords-mailinglist {
+    margin-left: auto;
+  }
+}
