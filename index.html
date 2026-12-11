@@ -91,7 +91,8 @@ title: "ORDS-MV"
 
 <!-- Next events -->
 
-<section class="ords-events">
+
+<section class="ords-activities ords-events">
 
   <h2>Upcoming Events</h2>
 
@@ -99,26 +100,26 @@ title: "ORDS-MV"
   {% assign events = site.data.events | sort: "date" %}
   {% assign event_count = 0 %}
 
-  {% for event in events %}
-    {% if event.date >= today and event_count < 3 %}
+  <table class="ords-events-table">
+    <tbody>
 
-      <div class="ords-event">
+      {% for event in events %}
+        {% if event.date >= today and event_count < 3 %}
 
-        <div class="ords-event-date">
-          {{ event.date }}
-        </div>
+          <tr>
+            <td><strong>{{ event.date }}</strong></td>
+            <td>{{ event.title }}</td>
+            <td>{{ event.time }}</td>
+            <td>{{ event.location }}</td>
+          </tr>
 
-        <div class="ords-event-info">
-          <h3>{{ event.title }}</h3>
-          <p>{{ event.time }} · {{ event.location }}</p>
-        </div>
+          {% assign event_count = event_count | plus: 1 %}
 
-      </div>
+        {% endif %}
+      {% endfor %}
 
-      {% assign event_count = event_count | plus: 1 %}
-
-    {% endif %}
-  {% endfor %}
+    </tbody>
+  </table>
 
   {% if event_count == 0 %}
     <p>No upcoming events are currently scheduled.</p>

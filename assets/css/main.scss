@@ -561,54 +561,29 @@ h1, h2, h3, h4 {
 
 /* Upcoming Events on homepage */
 
-.ords-events {
-  margin: 1.5rem 0;
-}
-
-.ords-events h2 {
-  font-size: 1.6rem;
-  margin: 0 0 0.8rem;
-}
-
-.ords-event {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.6rem 0;
-  border-bottom: 1px solid #e2e8f0;
-}
-
-.ords-event-date {
-  background: #e8f3f2;
-  color: #176b75;
-  font-weight: 600;
+.ords-events-table {
+  display: table;
+  width: 100%;
+  border: none;
+  border-collapse: collapse;
+  margin: 0 0 0.5rem;
   font-size: 0.9rem;
-  padding: 0.6rem 0.8rem;
-  border-radius: 6px;
+}
+
+.ords-events-table td {
+  padding: 0.45rem 0.8rem;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.ords-events-table td:first-child {
+  color: #176b75;
   white-space: nowrap;
-  text-align: center;
-  flex-shrink: 0;
-}
-
-.ords-event-info {
-  flex: 1;
-}
-
-.ords-event-info h3 {
-  font-size: 1rem;
-  margin: 0;
-}
-
-.ords-event-info p {
-  font-size: 0.85rem;
-  margin: 0.2rem 0 0;
-  color: #64748b;
+  padding-left: 0;
 }
 
 .ords-all-events {
-  display: inline-block;
-  margin-top: 0.8rem;
   font-size: 0.9rem;
   font-weight: 600;
-  text-decoration: none;
 }
