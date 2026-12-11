@@ -3,7 +3,7 @@ permalink: /about/
 title: "About"
 sidebar:
   - title: "ORDS in MV"
-    text: "![ORDS in MV](/assets/images/ords-logo-large.png)"
+    text: "![ORDS in MV](/assets/images/ordsmv-hex-sticker.png)"
   - title: "Speakers"
     text: >-
       **Prof. Dr.-Ing. Frank Krüger**<br>
@@ -25,7 +25,7 @@ sidebar:
       [to the Website](https://www.ub.uni-rostock.de/wissenschaftliche-services/forschungsdaten/forschungsdaten/)
 ---
 
-**Open Reproducible Data Science and Statistics (ORDS) is a scientific network in Mecklenburg-Vorpommern. Its goal is to bundle regional expertise in the fields of data analysis and statistics with open and reproducible science. The focus is on the exchange of expertise between doctoral candidates and postdocs, but all other interested scientists are also welcome.**
+**Open Reproducible Data Science and Statistics (ORDS-MV) is a scientific network in Mecklenburg-Vorpommern. Its goal is to bundle regional expertise in the fields of data analysis and statistics with open and reproducible science. The focus is on the exchange of expertise between doctoral candidates and postdocs, but all other interested scientists are also welcome.**
 
 Due to the interdisciplinary character of modern data-driven science, the network explicitly addresses all disciplines.
 Besides general questions of data analysis, statistics and reproducibility, the network also focuses on programming environments such as R and Python.
