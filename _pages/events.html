@@ -5,6 +5,21 @@ permalink: /events/
 author_profile: false
 ---
 
-<p>Welcome to our upcoming events page.</p>
+<p>
+  Upcoming meetings, workshops, conferences and other events
+  relevant to the ORDS-MV community.
+</p>
 
-<p>Number of events: {{ site.data.events | size }}</p>
+{% for event in site.data.events %}
+
+  <h2>{{ event.title }}</h2>
+
+  <p>
+    <strong>{{ event.date }}</strong>
+    | {{ event.time }}
+    | {{ event.location }}
+  </p>
+
+  <p>{{ event.description }}</p>
+
+{% endfor %}
